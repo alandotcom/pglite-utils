@@ -10,7 +10,7 @@
     "db:init": "pnpm dlx tsx prisma/initialize.ts"
   },
   "dependencies": {
-    "@auth/core": "^0.38.0",
+    "@auth/core": "^0.41.3",
     "@auth/prisma-adapter": "^2.8.0",
     "@electric-sql/pglite": "^0.2.17",
     "@prisma/client": "^6.10.1",
